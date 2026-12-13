@@ -46,6 +46,12 @@ holds the listings from it, grouped by kind:
 
 ## Quickstart
 
+### Test a source citation
+
+Index [the fictional onboarding guide](samples/onboarding.md) in a test collection. Ask *When can I open the workshop files?* Expect an answer mentioning Company Portal compliance with a citation to `onboarding.md`, section *First sign-in*. Ask for the Wi-Fi password as a negative control. The document supplies no password.
+
+For a repeatable dependency set, use Python 3.12 on Linux x86-64 in a fresh virtual environment. From the repository root run `python -m pip install -r requirements.txt -c constraints-py312.txt`. The [December 2026 snapshot](constraints-py312.txt) includes transitive dependencies. It was checked with the package resolver. Cloud resources, model availability and permissions still need separate verification.
+
 ```bash
 git clone https://github.com/JayRHa/ai-search-foundry-iq-book-code
 cd ai-search-foundry-iq-book-code
