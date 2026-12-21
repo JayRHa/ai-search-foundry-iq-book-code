@@ -3,9 +3,9 @@
 
 azure-search-documents>=11.6.0
 azure-identity>=1.17.0
-azure-ai-projects>=1.0.0
+azure-ai-projects>=2.12.1
 azure-ai-evaluation>=1.0.0
-openai>=1.40.0
+openai>=3.73.0
 requests>=2.32.0
 
 # Only needed if you run the custom Web API skill in ch07 as an Azure Function:
